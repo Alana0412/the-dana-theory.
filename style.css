@@ -1,0 +1,150 @@
+body {
+    background: radial-gradient(circle, #0a192f 0%, #020c1b 100%);
+    display: flex;
+    flex-direction: column; /* Cambiado a columna para apilar elementos */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* DECORACIÓN BOTÁNICA MAXIMALISTA */
+.planta {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.15; /* Bajamos un poco la opacidad para que no sature tanto */
+    pointer-events: none;
+    z-index: 1;
+}
+.planta-izq {
+    top: -50px;
+    left: -50px;
+    background-image: url('https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?q=80&w=400');
+    transform: rotate(45deg);
+}
+.planta-der {
+    bottom: -50px;
+    right: -50px;
+    background-image: url('https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?q=80&w=400');
+    transform: rotate(-135deg);
+}
+
+/* MARCADOR CORREGIDO: Ya no flota encima de todo, ahora respeta su propio espacio */
+.hud {
+    font-size: 1.3rem;
+    color: #ffd700;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+    border-bottom: 3px double #ffd700;
+    padding-bottom: 5px;
+    margin-bottom: 25px; /* Empuja el contenedor hacia abajo limpiamente */
+    z-index: 10;
+    text-align: center;
+}
+
+/* CONTENEDOR ESTILO MARCO ANTIGUO ORO */
+.contenedor {
+    text-align: center;
+    border: 8px double #d4af37;
+    padding: 35px;
+    background: linear-gradient(135deg, rgba(13, 39, 69, 0.95) 0%, rgba(5, 19, 36, 0.98) 100%);
+    box-shadow: 0 0 60px rgba(0, 255, 255, 0.25), inset 0 0 30px rgba(212, 175, 55, 0.3);
+    max-width: 650px;
+    width: 100%;
+    border-radius: 20px;
+    z-index: 5;
+    backdrop-filter: blur(5px);
+    box-sizing: border-box;
+}
+
+#titulo {
+    font-size: 2.3rem; /* Ajustado ligeramente para mejor proporción */
+    color: #ffd700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0 0 20px 0; /* Asegura espacio antes de la imagen */
+    text-shadow: 2px 2px 0px #000;
+    line-height: 1.2;
+}
+
+/* CONTENEDOR DE LA IMAGEN JUEGO */
+#contenedor-ilustracion {
+    width: 100%;
+    max-height: 240px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    border-radius: 10px;
+}
+
+#imagen-personaje {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+#imagen-personaje:hover {
+    transform: scale(1.03);
+}
+
+#pregunta {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #f0f0f0;
+    margin-bottom: 25px;
+}
+
+.boton-inicio {
+    background: linear-gradient(45deg, #00ffff, #ff00ff);
+    border: 3px solid #ffd700;
+    padding: 15px 45px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.boton-inicio:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+.boton-opcion {
+    background: rgba(255, 255, 255, 0.03);
+    border: 2px solid #00ffff;
+    color: #fff;
+    padding: 14px 20px;
+    margin: 10px auto;
+    cursor: pointer;
+    font-size: 1.05rem;
+    font-weight: bold;
+    border-radius: 6px;
+    width: 90%;
+    display: block; /* Forzamos un despliegue de bloque limpio */
+    transition: all 0.3s ease;
+    text-align: left;
+    padding-left: 25px;
+    box-sizing: border-box;
+}
+
+.boton-opcion:hover {
+    background: linear-gradient(90deg, #00ffff 0%, transparent 100%);
+    color: #fff;
+    box-shadow: -5px 0 15px #00ffff;
+    transform: translateX(10px);
+}

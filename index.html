@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>The Dana Theory: Misión UNAM</title>
+</head>
+<body>
+    <!-- Decoración Maximalista de Plantas en las esquinas -->
+    <div class="planta planta-izq"></div>
+    <div class="planta planta-der"></div>
+
+    <div class="hud">Dra. Dana | <span id="puntuacion">0</span> Puntos UNAM 👑</div>
+
+    <div class="contenedor" id="pantalla-juego">
+        <h1 id="titulo">The Dana Theory</h1>
+        
+        <!-- Contenedor especial para Snoopy o los perritos en formato imagen -->
+        <div id="contenedor-ilustracion">
+            <img id="imagen-personaje" src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=500" alt="Bienvenida">
+        </div>
+
+        <p id="pregunta">Bienvenida, Dana. Tu guardia en el hospital más maximalista, elegante y botánico de la UNAM está por comenzar. ¿Lista para brillar?</p>
+        
+        <div id="opciones">
+            <button class="boton-inicio" onclick="iniciarJuego()">INICIAR GUARDIA ✨</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
